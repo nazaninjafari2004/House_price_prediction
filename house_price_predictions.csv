@@ -1,0 +1,4 @@
+Area_sqft,Bedrooms,Bathrooms,HouseAge,LotSize_sqft,Quality,Location,Garage,Renovated,PredictedPrice_USD
+1500,2,1.5,20,4000,Average,Suburb,Yes,No,396139.71166807786
+2500,3,2.5,10,6000,Good,City Center,Yes,Yes,591658.7788237733
+3500,4,3.0,5,9000,Excellent,Suburb,Yes,Yes,780506.582926587
